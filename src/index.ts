@@ -11,6 +11,7 @@ import asana from './routes/asana.js';
 import huerfanas from './routes/huerfanas.js';
 import carasColgadas from './routes/caras-colgadas.js';
 import logs from './routes/logs.js';
+import deploys from './routes/deploys.js';
 import { requireAuth } from './lib/auth.js';
 
 const app = express();
@@ -44,6 +45,7 @@ app.use('/api/asana', asana);
 app.use('/api/huerfanas', huerfanas);
 app.use('/api/caras-colgadas', carasColgadas);
 app.use('/api/logs', logs);
+app.use('/api/deploys', deploys);
 
 app.use((err: any, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
   console.error('[qeb-diff]', err);

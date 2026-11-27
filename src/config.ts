@@ -92,6 +92,12 @@ export const config = {
     doComponent: (process.env.DO_COMPONENT ?? '').trim(),
     doToken: (process.env.DO_TOKEN ?? '').trim(),
   },
+  github: {
+    token: (process.env.GITHUB_TOKEN ?? '').trim(),
+    repo: (process.env.GITHUB_REPO ?? 'Develop-QEB/front-qeb').trim(),
+    branch: (process.env.GITHUB_BRANCH ?? 'dev').trim(),
+    liveUrl: (process.env.DEPLOY_LIVE_URL ?? '').trim(),
+  },
 };
 
 export const DB_NAMES: DbName[] = ['main', 'dev', 'release', 'stage'];
